@@ -14,9 +14,6 @@ df = df.applymap(lambda x: int(x) if isinstance(x, float) else x)
 df = df.dropna(axis=1, how="all")
 
 
-
-
-
 #SEGMENT CODE
 
 
@@ -47,7 +44,6 @@ print(df.dtypes)
 
 
 
-
 import pyodbc
 
 conn_str = (
@@ -56,7 +52,6 @@ conn_str = (
     r"Database=Tesis;"
     r"Trusted_Connection=yes;"
 )
-
 
 try:
     conn = pyodbc.connect(conn_str)

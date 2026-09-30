@@ -41,7 +41,8 @@ conn_str = {
     "host": "192.168.50.234",
     "dbname": "tesis",
     "user": "tesis",
-    "password": "tesis"
+    "password": "tesis",
+    "port": 5433,
 }
 
 try:
